@@ -30,7 +30,7 @@
     },
     "dependencies": {
         "mz":                               "2.7.0",
-        "glob":                             "7.1.6",
+        "glob":                             "14.0.6",
         "glob-promise":                     "3.4.0",
         "mkdirp-promise":                   "5.0.1",
         "chalk":                            "3.0.0",
